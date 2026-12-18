@@ -3,6 +3,14 @@
   "version": "1.0.0",
   "description": "Forward DSH session ID in x-deepseek-harness-session-id header for llm-pi-ai requests",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/londbell/dsh-pi-ai-session-header.git"
+  },
+  "homepage": "https://github.com/londbell/dsh-pi-ai-session-header#readme",
+  "bugs": {
+    "url": "https://github.com/londbell/dsh-pi-ai-session-header/issues"
+  },
   "type": "module",
   "keywords": [
     "dsh",
