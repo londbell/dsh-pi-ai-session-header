@@ -1,0 +1,36 @@
+{
+  "name": "dsh-pi-ai-session-header",
+  "version": "1.0.0",
+  "description": "Forward DSH session ID in x-deepseek-harness-session-id header for llm-pi-ai requests",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "llm-pi-ai",
+    "session-header",
+    "magpie",
+    "litellm"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-alpha.3"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

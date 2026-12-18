@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "pi-ai session header",
+    "description": "Forwards the DSH session ID in x-deepseek-harness-session-id for llm-pi-ai custom provider requests (Magpie, LiteLLM, etc.)."
+  }
+}

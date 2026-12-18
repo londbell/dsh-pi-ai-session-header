@@ -1,0 +1,4 @@
+- insert:
+    - id: pi-ai-session-header
+      name: 'dsh-pi-ai-session-header'
+      config: {}

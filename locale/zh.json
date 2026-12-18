@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "pi-ai 会话头注入",
+    "description": "为 llm-pi-ai 自定义路由请求自动附加 x-deepseek-harness-session-id 请求头，让 Magpie、LiteLLM 等网关能按会话分组与记录对话。"
+  }
+}
